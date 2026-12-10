@@ -24,13 +24,15 @@ const RECIPE = [
   `DOUGH: ${DOUGH.flour} g bread flour; ${DOUGH.milk} ml whole milk warmed to 40°C; 2 large eggs; ${DOUGH.sugar} g sugar; ${DOUGH.butter} g soft butter; ${DOUGH.yeast} g instant yeast; ${DOUGH.salt} g salt; 1/4 tsp nutmeg. 2 L oil to fry.`,
   "GLAZE: 55 g butter; 200 g icing sugar; 40 ml milk; 2 tbsp maple syrup; pinch salt.",
   "1. Stir milk, yeast, sugar; wait 5 min till foamy.",
-  "2. Add eggs, flour, salt, nutmeg; knead 3 min. Add butter bit by bit; knead 8 min till smooth, slightly tacky.",
-  "3. Cover; rise in a warm spot 60-90 min till doubled.",
-  "4. Roll 1.3 cm thick; cut 8 cm rounds with 2.5 cm holes; set on floured parchment squares.",
-  "5. Cover; proof 30-45 min till puffy and a fingertip dent springs back slowly.",
-  "6. Heat oil 5 cm deep to 175°C (thermometer). Fry 3 at a time, 75 s per side, till deep golden. Drain on a rack; keep oil 170-180°C.",
-  "7. Glaze: brown the butter 4-5 min till nutty, whisk in the rest till smooth.",
-  "8. Dip donuts after 5 min cooling; set 10 min.",
+  // Revision 2 (criterion 3, no gaps for a first timer): hand-kneading time, the glaze spelled
+  // out, a doneness check inside the first donut, and which side to dip.
+  "2. Add eggs, flour, salt, nutmeg; knead 3 min. Add butter bit by bit; knead 8 min by mixer (12 by hand) till smooth, slightly tacky.",
+  "3. Cover; rise somewhere warm 60-90 min till doubled.",
+  "4. Roll 1.3 cm thick; cut 8 cm rounds, 2.5 cm holes; set on floured parchment squares.",
+  "5. Cover; proof 30-45 min till puffy; a fingertip dent springs back slowly.",
+  "6. Heat oil 5 cm deep to 175°C (thermometer). Fry 3 at a time, 75 s per side, till deep golden; break the first open: no raw dough. Drain on a rack; keep oil 170-180°C.",
+  "7. Glaze: brown butter 4-5 min till nutty; whisk in sugar, milk, syrup, salt.",
+  "8. Cool donuts 5 min; dip tops; set 10 min.",
 ];
 
 const REQUIRED: Array<[string, RegExp]> = [
