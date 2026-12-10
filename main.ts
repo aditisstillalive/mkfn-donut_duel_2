@@ -20,7 +20,8 @@ const RANGES: Record<string, [number, number, number]> = {
 };
 
 const RECIPE = [
-  "Brown-Butter Maple Yeast Donuts (10)",
+  // Review: brown butter is only in the glaze, so the title says so.
+  "Yeast Donuts with Brown-Butter Maple Glaze (10)",
   `DOUGH: ${DOUGH.flour} g bread flour; ${DOUGH.milk} ml whole milk warmed to 40°C; 2 large eggs; ${DOUGH.sugar} g sugar; ${DOUGH.butter} g soft butter; ${DOUGH.yeast} g instant yeast; ${DOUGH.salt} g salt; 1/4 tsp nutmeg. 2 L oil to fry.`,
   "GLAZE: 55 g butter; 200 g icing sugar; 40 ml milk; 2 tbsp maple syrup; pinch salt.",
   "1. Stir milk, yeast, sugar; wait 5 min till foamy.",
